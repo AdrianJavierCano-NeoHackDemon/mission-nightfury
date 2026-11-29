@@ -1,7 +1,7 @@
 import React from 'react';
 import { BookOpen, Sparkles, ArrowRight, Volume2 } from 'lucide-react';
 import { THEORY_DATA } from '../data/theoryData.js';
-import { GRADE1_THEORY } from '../data/curriculum.js';
+import { GRADE1_THEORY, GRADE2_THEORY } from '../data/curriculum.js';
 import { UI_TEXT } from '../i18n/translations.js';
 import { speakText } from '../utils/voiceEngine.js';
 import ToothlessAvatar from './svg/ToothlessAvatar.jsx';
@@ -54,7 +54,7 @@ const POLYHEDRA_LIST = [
 
 export default function TheoryView({ island, onStartPractice, lang = 'es', playfulMode = false }) {
   const t = UI_TEXT[lang] || UI_TEXT.es;
-  const g1Raw = GRADE1_THEORY[island.id];
+  const g1Raw = GRADE1_THEORY[island.id] || GRADE2_THEORY[island.id];
   const theory = g1Raw
     ? {
         intro: lang === 'en' ? g1Raw.introEn : g1Raw.introEs,

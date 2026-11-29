@@ -4,6 +4,7 @@ import { generateGeometryQuestion, generateGeometryRound } from './geometryGen.j
 import { generateMeasureQuestion, generateMeasureRound } from './measureGen.js';
 import { generateStatsQuestion, generateStatsRound } from './statsGen.js';
 import { generateGrade1Round, generateGrade1Exam } from './grade1Gen.js';
+import { generateGrade2Round, generateGrade2Exam } from './grade2Gen.js';
 
 export const ROUND_GENERATORS = {
   numbers: generateNumbersRound,
@@ -25,6 +26,9 @@ export function generateRoundForIsland(islandId, level = 1, count = 10, lang = '
   if (islandId?.startsWith('g1_')) {
     return generateGrade1Round(islandId, level, count, lang);
   }
+  if (islandId?.startsWith('g2_')) {
+    return generateGrade2Round(islandId, level, count, lang);
+  }
   const fn = ROUND_GENERATORS[islandId];
   return fn ? fn(level, count) : [];
 }
@@ -32,6 +36,9 @@ export function generateRoundForIsland(islandId, level = 1, count = 10, lang = '
 export function generateExamQuestions(mode = 'short', gradeId = 'grade4', lang = 'es') {
   if (gradeId === 'grade1') {
     return generateGrade1Exam(mode, lang);
+  }
+  if (gradeId === 'grade2') {
+    return generateGrade2Exam(mode, lang);
   }
 
   const perAxis = mode === 'full' ? 4 : 2;

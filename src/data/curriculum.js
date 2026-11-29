@@ -30,7 +30,7 @@ export const GRADES = [
     nameEn: '2nd Grade',
     cycleEs: 'Unidad Pedagógica',
     playfulMode: true,
-    ready: false,
+    ready: true,
     topicsEs: 'Numeración hasta 3 cifras (1.000), valor posicional, campo aditivo, dobles/triples/mitades, cuerpos (caras/aristas/vértices), cm/L/kg, calendario y tablas',
     topicsEn: 'Up to 3-digit numbers (1,000), place value, add/sub, doubles/triples/halves, 3D shapes, cm/L/kg, calendar & tables',
     color: 'from-orange-500 to-amber-500',
@@ -311,8 +311,178 @@ export const GRADE1_THEORY = {
   },
 };
 
+export const GRADE2_ISLANDS = [
+  {
+    id: 'g2_numbers',
+    gradeId: 'grade2',
+    number: 1,
+    name: 'Isla de los Cienes (hasta 1.000)',
+    nameEn: 'Hundreds Island (up to 1,000)',
+    shortName: 'Numeración',
+    shortNameEn: 'Numbers',
+    subtitle: 'Números de 3 cifras, valor posicional (C, D, U) y escalas',
+    subtitleEn: '3-digit numbers, place value (H, T, O) & number patterns',
+    badgeName: 'Escama de los Cienes',
+    badgeNameEn: 'Hundreds Scale',
+    color: 'from-orange-500 to-amber-500',
+    icon: 'compass',
+  },
+  {
+    id: 'g2_ops',
+    gradeId: 'grade2',
+    number: 2,
+    name: 'Isla de Sumas, Restas, Dobles y Triples',
+    nameEn: 'Add, Sub, Doubles, Triples & Halves',
+    shortName: 'Operaciones',
+    shortNameEn: 'Operations',
+    subtitle: 'Problemas aditivos, complementos al 100, dobles, triples y mitades',
+    subtitleEn: 'Word problems, make 100, doubles, triples & halves',
+    badgeName: 'Llama Triple',
+    badgeNameEn: 'Triple Flame',
+    color: 'from-rose-500 to-pink-600',
+    icon: 'zap',
+  },
+  {
+    id: 'g2_geometry',
+    gradeId: 'grade2',
+    number: 3,
+    name: 'Isla de Figuras y Cuerpos',
+    nameEn: '2D & 3D Geometry Island',
+    shortName: 'Geometría',
+    shortNameEn: 'Geometry',
+    subtitle: 'Figuras planas vs. cuerpos geométricos: caras, aristas y vértices',
+    subtitleEn: '2D vs 3D shapes: faces, edges & vertices',
+    badgeName: 'Cubo Mágico',
+    badgeNameEn: 'Magic Cube',
+    color: 'from-sky-500 to-indigo-600',
+    icon: 'box',
+  },
+  {
+    id: 'g2_measure',
+    gradeId: 'grade2',
+    number: 4,
+    name: 'Isla de Medida y Calendario',
+    nameEn: 'Measure & Calendar Island',
+    shortName: 'Medida y Tiempo',
+    shortNameEn: 'Measure & Time',
+    subtitle: 'Semanas, meses, regla (cm), litro (L) y kilogramo (kg)',
+    subtitleEn: 'Weeks, months, ruler (cm), liter (L) & kilogram (kg)',
+    badgeName: 'Reloj de Berk',
+    badgeNameEn: 'Berk Clock',
+    color: 'from-emerald-500 to-teal-600',
+    icon: 'ruler',
+  },
+  {
+    id: 'g2_tables',
+    gradeId: 'grade2',
+    number: 5,
+    name: 'Isla de Listas y Tablas',
+    nameEn: 'Lists & Tables Island',
+    shortName: 'Tablas de Datos',
+    shortNameEn: 'Data Tables',
+    subtitle: 'Interpretar tablas, calcular totales y diferencias',
+    subtitleEn: 'Read tables, find totals & differences',
+    badgeName: 'Ojo Observador',
+    badgeNameEn: 'Sharp Eye',
+    color: 'from-violet-500 to-purple-600',
+    icon: 'bar-chart',
+  },
+];
+
+export const GRADE2_THEORY = {
+  g2_numbers: {
+    introEs:
+      'En 2.º grado (DGE Mendoza) trabajamos con números de hasta 3 cifras (hasta 1.000). Cada cifra ocupa un lugar: Centenas (cienes), Decenas (dieces) y Unidades (unos).',
+    introEn:
+      'In 2nd Grade (DGE Mendoza curriculum) we work with 3-digit numbers up to 1,000 using Hundreds, Tens, and Ones.',
+    sections: [
+      {
+        titleEs: '1. Cienes, Dieces y Unos',
+        titleEn: '1. Hundreds, Tens & Ones',
+        descriptionEs: 'Mirá cómo se arma el número 438:',
+        descriptionEn: 'See how 438 is built:',
+        highlightsEs: [
+          { label: '438 = 400 + 30 + 8', detail: '4 cienes + 3 dieces + 8 unos.' },
+          { label: 'Cruzar la centena', detail: 'Antes del 300 está el 299; después del 299 viene el 300.' },
+        ],
+        highlightsEn: [
+          { label: '438 = 400 + 30 + 8', detail: '4 hundreds + 3 tens + 8 ones.' },
+          { label: 'Crossing hundreds', detail: 'Before 300 is 299; after 299 comes 300.' },
+        ],
+      },
+    ],
+  },
+  g2_ops: {
+    introEs:
+      'En 2.º grado resolvemos sumas y restas más grandes y dominamos los cálculos de DOBLES, TRIPLES y MITADES.',
+    introEn:
+      'In 2nd Grade we solve bigger additions & subtractions and master DOUBLES, TRIPLES, and HALVES.',
+    sections: [
+      {
+        titleEs: '1. Dobles, Triples y Mitades',
+        titleEn: '1. Doubles, Triples & Halves',
+        descriptionEs: 'Tres trucos que te ayudan a calcular rapidísimo:',
+        descriptionEn: 'Three tricks for super fast mental math:',
+        highlightsEs: [
+          { label: 'DOBLE (×2)', detail: 'Sumar 2 veces: doble de 15 = 15 + 15 = 30.' },
+          { label: 'TRIPLE (×3)', detail: 'Sumar 3 veces: triple de 6 = 6 + 6 + 6 = 18.' },
+          { label: 'MITAD', detail: 'Repartir en 2 iguales: mitad de 20 = 10.' },
+        ],
+        highlightsEn: [
+          { label: 'DOUBLE (×2)', detail: 'Add twice: double 15 = 15 + 15 = 30.' },
+          { label: 'TRIPLE (×3)', detail: 'Add 3 times: triple 6 = 6 + 6 + 6 = 18.' },
+          { label: 'HALF', detail: 'Split into 2 equal parts: half of 20 = 10.' },
+        ],
+      },
+    ],
+  },
+  g2_geometry: {
+    introEs:
+      'Diferenciamos figuras planas (tienen lados y vértices) de cuerpos geométricos (tienen volumen, caras, aristas y vértices).',
+    introEn:
+      'We tell 2D flat shapes (sides & corners) apart from 3D solids (volume, faces, edges & vertices).',
+    sections: [
+      {
+        titleEs: '1. Figuras planas vs. Cuerpos',
+        titleEn: '1. Flat 2D Shapes vs 3D Solids',
+        descriptionEs: 'El cubo tiene 6 caras cuadradas y 8 vértices; la pirámide de base cuadrada tiene 5 vértices.',
+        descriptionEn: 'A cube has 6 square faces and 8 vertices; a square pyramid has 5 vertices.',
+      },
+    ],
+  },
+  g2_measure: {
+    introEs:
+      'Usamos el calendario para calcular duraciones en días, semanas y meses, y elegimos entre regla (cm), litro (L) y kilogramo (kg).',
+    introEn:
+      'We use the calendar to measure days, weeks, and months, and choose between ruler (cm), liter (L), and kilogram (kg).',
+    sections: [
+      {
+        titleEs: '1. Tiempo y Unidades Cotidianas',
+        titleEn: '1. Time & Everyday Units',
+        descriptionEs: '1 semana = 7 días · 2 semanas = 14 días · 1 año = 12 meses.',
+        descriptionEn: '1 week = 7 days · 2 weeks = 14 days · 1 year = 12 months.',
+      },
+    ],
+  },
+  g2_tables: {
+    introEs:
+      'Las tablas organizan datos para saber totales (sumando filas) y diferencias (restando la fila mayor menos la menor).',
+    introEn:
+      'Tables organize data so we can find totals (adding rows) and differences (subtracting rows).',
+    sections: [
+      {
+        titleEs: '1. Leer y comparar tablas',
+        titleEn: '1. Reading & Comparing Tables',
+        descriptionEs: 'Contá cada fila con calma antes de sumar o restar.',
+        descriptionEn: 'Count each row carefully before adding or subtracting.',
+      },
+    ],
+  },
+};
+
 export function getIslandsForGrade(gradeId) {
   if (gradeId === 'grade1') return GRADE1_ISLANDS;
+  if (gradeId === 'grade2') return GRADE2_ISLANDS;
   if (gradeId === 'grade4') return GRADE4_ISLANDS;
   return [];
 }
